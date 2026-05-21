@@ -52,6 +52,10 @@ gcloud projects add-iam-policy-binding $PROJECT_ID `
 
 gcloud projects add-iam-policy-binding $PROJECT_ID `
   --member="serviceAccount:$SERVICE_ACCOUNT_EMAIL" `
+  --role="roles/appengine.serviceAdmin"
+
+gcloud projects add-iam-policy-binding $PROJECT_ID `
+  --member="serviceAccount:$SERVICE_ACCOUNT_EMAIL" `
   --role="roles/storage.objectAdmin"
 
 gcloud projects add-iam-policy-binding $PROJECT_ID `

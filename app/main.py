@@ -12,7 +12,7 @@ logging.basicConfig(level=logging.INFO)
 
 app = FastAPI(
     title="Media Notes API",
-    version="0.1.0",
+    version="0.2.0",
     description="Learning project for App Engine, GitHub Actions, storage, database, and observability.",
 )
 
