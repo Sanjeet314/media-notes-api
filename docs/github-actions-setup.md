@@ -25,10 +25,10 @@ $POOL_ID="github-actions-pool"
 $PROVIDER_ID="github-provider"
 $SERVICE_ACCOUNT_ID="github-app-engine-deployer"
 $SERVICE_ACCOUNT_EMAIL="$SERVICE_ACCOUNT_ID@$PROJECT_ID.iam.gserviceaccount.com"
-$GITHUB_REPO="OWNER/REPO"
+$GITHUB_REPO="Sanjeet314/media-notes-api"
 ```
 
-Replace `OWNER/REPO` with the GitHub repository, for example `diracequation1/media-notes-api`.
+This must match the GitHub repository exactly: `Sanjeet314/media-notes-api`.
 
 ## Enable APIs
 
